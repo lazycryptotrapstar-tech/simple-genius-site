@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page not found — Simple Genius</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#050505" />
+  <!--
+    Cloudflare Pages serves this file with a 404 status for any path that
+    doesn't match a file. Its presence also turns off Pages' single-page-app
+    fallback, which is fine: the site is one page plus /privacy.
+  -->
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh; min-height: 100svh;
+      display: flex; align-items: center; justify-content: center;
+      background: #050505; color: #d1d5db;
+      font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
+      font-weight: 300; line-height: 1.7; padding: 3rem 1.5rem;
+      background-image: radial-gradient(ellipse at 50% 0%, rgba(168,85,247,0.1) 0%, transparent 60%);
+    }
+    main { max-width: 520px; text-align: center; }
+    .code { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.8rem; letter-spacing: 0.14em; color: #5cb832; }
+    h1 { margin-top: 0.8rem; color: #fff; font-weight: 700; font-size: clamp(1.8rem, 6vw, 2.4rem); letter-spacing: -0.03em; line-height: 1.15; }
+    p { margin-top: 1rem; font-size: 1rem; }
+    .actions { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; justify-content: center; align-items: center; }
+    .home {
+      display: inline-block; padding: 0.85rem 1.8rem; border-radius: 999px; text-decoration: none;
+      background: linear-gradient(135deg, #F5E07A, #D4AF37, #AA8A2E); color: #000; font-weight: 700; font-size: 0.95rem;
+    }
+    .mail { color: #D4AF37; text-decoration: none; font-size: 0.95rem; }
+    .mail:hover { text-decoration: underline; }
+    a:focus-visible { outline: 2px solid #D4AF37; outline-offset: 3px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="code">404</p>
+    <h1>This page doesn’t exist.</h1>
+    <p>The link may be old or mistyped. Everything Simple Genius offers is on the home page.</p>
+    <div class="actions">
+      <a class="home" href="/">Go to simplegenius.io</a>
+      <a class="mail" href="mailto:hello@simplegenius.io">hello@simplegenius.io</a>
+    </div>
+  </main>
+</body>
+</html>

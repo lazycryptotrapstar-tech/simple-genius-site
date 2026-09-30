@@ -61,6 +61,7 @@ public/
   og-image.png                 1200×630 social unfurl image (PNG — SVG og-images don't render)
   favicon.svg/.ico  icon-*.png apple-touch-icon.png  site.webmanifest
   privacy.html                 Static privacy page
+  404.html                     Real 404 (Pages serves it with a 404 status; disables SPA fallback)
   shots/                       Real screenshots for the Proof section
 src/
   main.jsx                     React 18 root mount
@@ -73,8 +74,12 @@ src/
     Watermark.jsx              Faint fixed background logo
     Nav.jsx  Hero.jsx  Footer.jsx
     Genius/                    useGenius.js, Genius.jsx, Genius.css
-    polish/                    MagneticButton, NumberTicker (unused), MarqueeRow, SpotlightCard, ScrollReveal
-    sections/                  Proof, HowItWorks, WhyUs, Contact
+    polish/                    MagneticButton, NumberTicker (unused), MarqueeRow (unused), SpotlightCard, ScrollReveal
+    sections/                  Proof, MissedCallCalculator, Packages, HowItWorks, WhyUs, Founder, FAQ, Contact
+  data/
+    packages.js                EVERY price and timeline (also copy into functions/_lib/geniusPrompt.js)
+    faq.js  site.js            FAQ copy; contact points and founder facts (FOUNDER.photo)
+    structuredData.js          JSON-LD, injected into <head> by scripts/prerender.mjs
 functions/
   _lib/                        geniusPrompt.js (server-side system prompt), http.js (shared guards)
   api/genius.js                Anthropic streaming proxy (validated, origin-gated, prompt-cached)
