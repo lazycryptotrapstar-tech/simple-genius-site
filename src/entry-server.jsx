@@ -1,5 +1,6 @@
 import { renderToString } from 'react-dom/server';
 import App from './App';
+import { buildStructuredData, toJsonLdScript } from './data/structuredData';
 
 /**
  * Server entry for the build-time prerender step (scripts/prerender.mjs).
@@ -9,4 +10,12 @@ import App from './App';
  */
 export function render() {
   return renderToString(<App />);
+}
+
+/**
+ * JSON-LD <script> blocks for <head>, built from src/data so prices and FAQ
+ * answers in structured data always match the page.
+ */
+export function renderStructuredData() {
+  return buildStructuredData().map(toJsonLdScript).join('\n  ');
 }
