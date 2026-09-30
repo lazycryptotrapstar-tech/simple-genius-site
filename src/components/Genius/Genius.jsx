@@ -8,7 +8,7 @@ import './Genius.css';
 // --- Configurable constants -------------------------------------------------
 const HEADLINE = 'Your phone answered, your jobs quoted, your calendar full.';
 const COMPOSER_LABEL = 'What are you trying to build?';
-const PLACEHOLDER_TEXT = 'Tell Genius what’s slowing you down…';
+const PLACEHOLDER_TEXT = 'What’s slowing you down?';
 const SUGGESTIONS = [
   'We miss calls and leads go cold',
   'What does a build cost?',
