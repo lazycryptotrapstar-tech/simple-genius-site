@@ -13,15 +13,15 @@ const priceLine = [...PACKAGES, CARE_PLAN]
 export const FAQ = [
   {
     q: 'Who owns the code and the data?',
-    a: 'You do. Your system runs in accounts set up in your name, and the code, documentation, and logins are handed over. If we stop working together, it keeps running without us.',
+    a: 'You do. At hand-off, the code, documentation, data, and logins move into your name. If we stop working together, it keeps running without us.',
   },
   {
     q: 'What does it cost to run each month?',
-    a: `We estimate that hosting and AI usage come to tens of dollars a month for a typical small business. Busy phone lines and heavy AI use cost more, so we estimate yours during the ${blueprint.name}, before you commit to a build. The care plan is optional and separate.`,
+    a: `Hosting and AI usage depend on volume: a busy phone line costs more than a web intake form. We estimate yours during the ${blueprint.name}, before you commit to a build. The care plan is optional and separate.`,
   },
   {
     q: 'What if Dee is unavailable?',
-    a: 'Everything is in your name and written down: the code, the accounts, and how the pieces fit together. Another developer can pick it up without starting over.',
+    a: 'At hand-off everything moves into your name and is written down: the code, the accounts, and how the pieces fit together. Another developer can pick it up without starting over.',
   },
   {
     q: 'Do I need to change the tools I use?',

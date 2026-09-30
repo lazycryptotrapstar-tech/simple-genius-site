@@ -89,7 +89,7 @@ export const CARE_PLAN = {
 export const TERMS = [
   'Fixed price, agreed before we build.',
   'Paid in milestones, never all up front.',
-  'Your code, data, and accounts are in your name from day one.',
+  'At hand-off, your code, data, and accounts move into your name.',
 ];
 
 /** "from $9,500" / "$2,500" / "from $750/mo" */

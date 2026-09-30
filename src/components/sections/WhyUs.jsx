@@ -8,7 +8,7 @@ const CARDS = [
   { title: 'You own it. We hand it over.', body: "Everything we build belongs to you. We train your staff, document how it works, and make sure you're never dependent on us to keep it running." },
   // Keep every clause here true of how systems are actually set up. No
   // certifications or AI-training claims: they can't be verified from here.
-  { title: 'Your data stays yours', body: 'Your system runs in accounts set up in your name, and the code is handed over with it. Your customer records stay in your accounts, and we never sell them.' },
+  { title: 'Your data stays yours', body: 'At hand-off, the code, the data, and the accounts it runs on move into your name. Your customer records are yours, and we never sell them.' },
 ];
 
 export default function WhyUs() {
