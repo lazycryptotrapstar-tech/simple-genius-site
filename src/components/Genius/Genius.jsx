@@ -2,14 +2,16 @@ import { useEffect, useRef, useState } from 'react';
 import { useGenius } from './useGenius';
 import SpotlightCard from '../polish/SpotlightCard';
 import MagneticButton from '../polish/MagneticButton';
+import { CALENDAR_URL, EMAIL, DEMO_PHONE, DEMO_PHONE_TEL, FOUNDER } from '../../data/site';
 import './Genius.css';
 
 // --- Configurable constants -------------------------------------------------
-const CALENDAR_URL = 'https://cal.com/dee-chitman-kelly-los110/30min';
-const PLACEHOLDER_TEXT = 'Message Genius…';
+const HEADLINE = 'Your phone answered, your jobs quoted, your calendar full.';
+const COMPOSER_LABEL = 'What are you trying to build?';
+const PLACEHOLDER_TEXT = 'Tell Genius what’s slowing you down…';
 const SUGGESTIONS = [
   'We miss calls and leads go cold',
-  'No-shows are killing my estimates',
+  'What does a build cost?',
   'Show me something you’ve built',
 ];
 // ---------------------------------------------------------------------------
@@ -32,7 +34,7 @@ const displayText = (t) =>
  * domains, and the Switchboard demo phone number. Whitelist-based on purpose —
  * generic linkification would false-positive on emails and stray dots.
  */
-const LINK_RE = /(https?:\/\/[^\s]+|(?:demo\.simplegenius\.io|nsaballoonco\.com|cal\.com\/)[^\s]*|\+?1?\s?\(469\)\s?754-0536)/g;
+const LINK_RE = /(https?:\/\/[^\s]+|(?:demo\.simplegenius\.io|platinum\.simplegenius\.io|switchboard\.simplegenius\.io|nsaballoonco\.com|cal\.com\/)[^\s]*|\+?1?\s?\(469\)\s?754-0536)/g;
 const PHONE_RE = /\(469\)\s?754-0536/;
 
 const renderRich = (text) =>
@@ -55,7 +57,8 @@ const renderRich = (text) =>
 const proofMentionKey = (t) =>
   t.includes('demo.simplegenius.io') ? 'athletics'
   : t.includes('nsaballoonco.com') ? 'nsa'
-  : PHONE_RE.test(t) ? 'switchboard'
+  : t.includes('platinum.simplegenius.io') ? 'platinum'
+  : PHONE_RE.test(t) || t.includes('switchboard.simplegenius.io') ? 'switchboard'
   : null;
 
 const SendIcon = () => (
@@ -176,13 +179,13 @@ export default function Genius() {
   if (briefEmitted) {
     return (
       <div className="genius genius--closing">
-        <h1 className="sr-only">Simple Genius — AI operational platforms</h1>
+        <h1 className="sr-only">{HEADLINE}</h1>
         <div className="genius-confirm-card">
           <div className="genius-confirm-icon" aria-hidden="true">✦</div>
           <h2 className="genius-confirm-title">We've got your details.</h2>
           <p className="genius-confirm-body">
-            The Simple Genius team will be in touch within one business day.
-            Want to skip the wait? Grab a time right here:
+            {FOUNDER.firstName} reads every brief personally and replies within one
+            business day. Want to skip the wait? Grab a time right here:
           </p>
           {CALENDAR_URL && (
             <>
@@ -211,14 +214,10 @@ export default function Genius() {
     <div className={`genius ${hasConversation ? 'genius--active' : 'genius--resting'}`}>
       {!hasConversation ? (
         <div className="genius-intro">
-          <h1 className="genius-headline">What are you trying to build?</h1>
+          <h1 className="genius-headline">{HEADLINE}</h1>
           <p className="genius-subline">
-            Simple Genius builds AI-powered operational platforms: custom CRMs, intake
-            agents, and workflow systems that run your day-to-day — and that you own.
-          </p>
-          <p className="genius-presence">
-            <span className="genius-presence-dot" aria-hidden="true"></span>
-            Genius is online
+            Simple Genius builds custom AI systems for Dallas–Fort Worth service
+            businesses. Live in weeks, at a fixed price, and yours to keep.
           </p>
         </div>
       ) : (
@@ -264,9 +263,21 @@ export default function Genius() {
       <div className="sr-only" aria-live="polite">{announcement}</div>
 
       <form className="genius-input-row" onSubmit={handleSubmit}>
+        {!hasConversation ? (
+          <div className="genius-label-row">
+            <label htmlFor="genius-input" className="genius-label">{COMPOSER_LABEL}</label>
+            <span className="genius-presence">
+              <span className="genius-presence-dot" aria-hidden="true"></span>
+              Genius is online
+            </span>
+          </div>
+        ) : (
+          <label htmlFor="genius-input" className="sr-only">Message Genius</label>
+        )}
         <SpotlightCard className="genius-input-shell">
           <textarea
             ref={inputRef}
+            id="genius-input"
             className="genius-input"
             rows={1}
             value={draft}
@@ -278,7 +289,6 @@ export default function Genius() {
               if (e.key === 'Enter' && !e.shiftKey) handleSubmit(e);
             }}
             placeholder={PLACEHOLDER_TEXT}
-            aria-label="Message Genius"
             autoComplete="off"
           />
           <MagneticButton
@@ -305,8 +315,18 @@ export default function Genius() {
               </li>
             ))}
           </ul>
+          <p className="genius-proofstrip">
+            <span className="genius-proofstrip-dot" aria-hidden="true"></span>
+            <span>
+              Already built in DFW:{' '}
+              <a href="#proof">a countertop fabricator’s quoting tool</a>,{' '}
+              <a href="#proof">an event studio’s AI intake agent</a>, and an AI
+              receptionist you can call right now at{' '}
+              <a href={DEMO_PHONE_TEL} className="genius-proofstrip-phone">{DEMO_PHONE}</a>.
+            </span>
+          </p>
           <p className="genius-notice">
-            Genius is an AI agent. Conversations go to the Simple Genius team.{' '}
+            Genius is an AI agent. Conversations go to {FOUNDER.firstName} at Simple Genius.{' '}
             <a href="/privacy">Privacy</a>
           </p>
         </>
@@ -314,7 +334,7 @@ export default function Genius() {
 
       {error && (
         <p className="genius-error" role="alert">
-          {error} Or email <a href="mailto:hello@simplegenius.io">hello@simplegenius.io</a> instead.
+          {error} Or email <a href={`mailto:${EMAIL}`}>{EMAIL}</a> instead.
         </p>
       )}
     </div>

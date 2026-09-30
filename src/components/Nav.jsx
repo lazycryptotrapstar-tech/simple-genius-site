@@ -1,6 +1,5 @@
 import Logo from './Logo';
-
-const CALENDAR_URL = 'https://cal.com/dee-chitman-kelly-los110/30min';
+import { CALENDAR_URL } from '../data/site';
 
 /** Wordmark: "Simple" white + "Genius." gold gradient. */
 function Wordmark({ fontSize = '1.15rem' }) {
@@ -27,7 +26,7 @@ export default function Nav() {
           </a>
 
           <a href={CALENDAR_URL} target="_blank" rel="noreferrer" className="nav-book-link">
-            Book a call {'↗︎'}
+            Book a 30-min call
           </a>
         </div>
       </div>

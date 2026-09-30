@@ -11,7 +11,7 @@ export default function Footer() {
             <span style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', fontWeight: 700, letterSpacing: '-0.02em', color: '#fff' }}>Simple </span>
             <span style={{ fontFamily: 'var(--font-display)', fontSize: '1.25rem', fontWeight: 700, letterSpacing: '-0.02em', background: 'linear-gradient(135deg,#F5E07A,#D4AF37,#AA8A2E)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>Genius.</span>
           </div>
-          <p style={{ fontSize: '0.6rem', letterSpacing: '0.15em', textTransform: 'uppercase', color: '#9ca3af' }}>
+          <p style={{ fontSize: '0.75rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: '#9ca3af' }}>
             McKinney, TX &nbsp;·&nbsp; <a href="mailto:hello@simplegenius.io" style={{ color: '#9ca3af', textDecoration: 'none' }}>hello@simplegenius.io</a>
           </p>
         </div>

@@ -67,19 +67,19 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
 }
 
 /* Section bits */
-.section-label { font-family: var(--font-mono); font-size: 0.68rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--lime); }
+.section-label { font-family: var(--font-mono); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--lime); }
 .accent-line { display: inline-block; width: 32px; height: 2px; background: var(--lime); margin-right: 12px; vertical-align: middle; }
 
 /* Gold pill CTA (Contact section) */
 .cta-pill {
   display: inline-block;
   margin-top: 2rem;
-  padding: 0.9rem 2.2rem;
+  padding: 0.95rem 2.2rem;
   border-radius: 999px;
   background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--gold-dark));
   color: #000;
   font-family: var(--font-display);
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -97,13 +97,13 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
 }
 .footer-links { display: flex; align-items: center; flex-wrap: wrap; gap: 1.75rem; }
 .footer-link {
-  font-family: var(--font-mono); font-size: 0.62rem; font-weight: 500; letter-spacing: 0.12em;
+  font-family: var(--font-mono); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em;
   text-transform: uppercase; color: #9ca3af; text-decoration: none; white-space: nowrap;
   transition: color 0.2s;
 }
 .footer-link:hover { color: var(--gold); }
 .footer-link--gold { color: var(--gold); }
-.footer-copy { font-size: 0.6rem; color: #9ca3af; letter-spacing: 0.1em; white-space: nowrap; }
+.footer-copy { font-size: 0.75rem; color: #9ca3af; letter-spacing: 0.1em; white-space: nowrap; }
 @media (max-width: 767px) {
   .footer-grid { flex-direction: column; align-items: center; text-align: center; gap: 1.75rem; }
   .footer-brand { display: flex; flex-direction: column; align-items: center; }
@@ -113,9 +113,9 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
 /* Proof list — aligned marker column on desktop, stacked on mobile */
 .proof-point { display: flex; gap: 1rem; align-items: baseline; }
 .proof-point-marker {
-  font-family: var(--font-mono); font-size: 0.62rem; font-weight: 500; letter-spacing: 0.1em;
+  font-family: var(--font-mono); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em;
   text-transform: uppercase; color: var(--lime); white-space: nowrap; flex-shrink: 0;
-  min-width: 98px;
+  min-width: 118px;
 }
 .proof-point-text { font-size: 0.95rem; color: #c8cdd6; line-height: 1.7; font-weight: 300; }
 @media (max-width: 480px) {
@@ -144,15 +144,17 @@ nav { position: fixed; top: 0; width: 100%; z-index: 50; }
 .nav-logo-clip svg { width: 62px; height: 62px; }
 
 /* Nav book-a-call link (the nav's one action) */
+/* Filled gold: the page's human path is always one tap away. */
 .nav-book-link {
-  font-family: var(--font-mono); font-size: 0.68rem; font-weight: 500; letter-spacing: 0.1em;
-  text-transform: uppercase; color: #9ca3af; text-decoration: none; white-space: nowrap;
-  padding: 0.55rem 1.1rem; border: 1px solid rgba(255,255,255,0.12); border-radius: 999px;
-  transition: color 0.2s, border-color 0.2s, background 0.2s;
+  font-family: var(--font-display); font-size: 0.85rem; font-weight: 700; letter-spacing: 0.01em;
+  color: #000; text-decoration: none; white-space: nowrap;
+  padding: 0.62rem 1.2rem; border-radius: 999px;
+  background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--gold-dark));
+  transition: box-shadow 0.2s, transform 0.2s;
 }
-.nav-book-link:hover { color: var(--gold-light); border-color: rgba(212,175,55,0.45); background: rgba(212,175,55,0.06); }
+.nav-book-link:hover { box-shadow: 0 0 24px rgba(212,175,55,0.35); transform: translateY(-1px); }
 @media (max-width: 420px) {
-  .nav-book-link { padding: 0.45rem 0.8rem; font-size: 0.6rem; letter-spacing: 0.06em; }
+  .nav-book-link { padding: 0.55rem 0.9rem; font-size: 0.8rem; }
   .nav-logo-clip, .nav-logo-clip svg { width: 44px; height: 44px; }
 }
 
@@ -174,7 +176,7 @@ nav { position: fixed; top: 0; width: 100%; z-index: 50; }
 }
 .proof-frame-dot { width: 9px; height: 9px; border-radius: 50%; background: rgba(255,255,255,0.14); }
 .proof-frame-url {
-  margin-left: 0.6rem; font-family: var(--font-mono); font-size: 0.66rem; font-weight: 400;
+  margin-left: 0.6rem; font-family: var(--font-mono); font-size: 0.75rem; font-weight: 400;
   color: #9ca3af; background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.06);
   border-radius: 6px; padding: 0.22rem 0.7rem;
 }
@@ -189,12 +191,12 @@ nav { position: fixed; top: 0; width: 100%; z-index: 50; }
 }
 .proof-frame-kicker {
   position: relative; display: block; margin-top: 1.2rem;
-  font-family: var(--font-mono); font-size: 0.64rem; font-weight: 400; letter-spacing: 0.08em;
+  font-family: var(--font-mono); font-size: 0.75rem; font-weight: 400; letter-spacing: 0.08em;
   text-transform: uppercase; color: #9ca3af;
 }
 .proof-frame-cta {
   position: relative; display: inline-block; margin-top: 0.5rem;
-  font-family: var(--font-mono); font-size: 0.66rem; font-weight: 500; letter-spacing: 0.1em;
+  font-family: var(--font-mono); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em;
   text-transform: uppercase; color: var(--gold);
 }
 
@@ -216,13 +218,13 @@ nav { position: fixed; top: 0; width: 100%; z-index: 50; }
 }
 .proof-call-row { display: flex; gap: 0.9rem; align-items: baseline; }
 .proof-call-marker {
-  font-family: var(--font-mono); font-size: 0.62rem; font-weight: 500; letter-spacing: 0.1em;
-  text-transform: uppercase; color: var(--gold); white-space: nowrap; flex-shrink: 0; min-width: 64px;
+  font-family: var(--font-mono); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--gold); white-space: nowrap; flex-shrink: 0; min-width: 76px;
 }
 .proof-call-text { font-size: 0.9rem; color: #c8cdd6; line-height: 1.6; font-weight: 300; }
 .proof-live {
   margin-left: auto; display: inline-flex; align-items: center; gap: 6px;
-  font-family: var(--font-mono); font-size: 0.6rem; font-weight: 500; letter-spacing: 0.12em;
+  font-family: var(--font-mono); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em;
   text-transform: uppercase; color: var(--lime-bright);
 }
 .proof-live-dot {
@@ -247,7 +249,7 @@ nav { position: fixed; top: 0; width: 100%; z-index: 50; }
 .stats-row { display: flex; align-items: stretch; flex-wrap: wrap; gap: 1.5rem 2.5rem; margin-top: 2.4rem; }
 .stat-item { display: flex; flex-direction: column; gap: 0.35rem; }
 .stat-num { font-size: 2.2rem; font-weight: 700; line-height: 1; letter-spacing: -0.02em; }
-.stat-label { font-size: 0.6rem; letter-spacing: 0.14em; text-transform: uppercase; color: #9ca3af; font-family: var(--font-mono); font-weight: 500; white-space: nowrap; }
+.stat-label { font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: #9ca3af; font-family: var(--font-mono); font-weight: 500; white-space: nowrap; }
 
 /* Rose accent variant (NSA) */
 .proof-frame--rose .proof-frame-body::before {
@@ -268,7 +270,7 @@ nav { position: fixed; top: 0; width: 100%; z-index: 50; }
 .hero-glow-top { position: absolute; top: -20vh; left: 50%; transform: translateX(-50%); width: 80vw; height: 60vh; background: radial-gradient(ellipse, rgba(168,85,247,0.13) 0%, transparent 70%); pointer-events: none; }
 .hero-glow-lime { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 60vw; height: 40vh; background: radial-gradient(ellipse, rgba(92,184,50,0.07) 0%, transparent 70%); pointer-events: none; }
 .hero-logo-mark {
-  width: clamp(140px, 22vw, 240px); height: clamp(140px, 22vw, 240px); margin-bottom: 2rem;
+  width: clamp(104px, 13vw, 168px); height: clamp(104px, 13vw, 168px); margin-bottom: 1.6rem;
   opacity: 0; transform: scale(0.85);
   animation: heroLogoIn 1s cubic-bezier(0.16,1,0.3,1) 0.2s forwards;
   filter: drop-shadow(0 0 50px rgba(168,85,247,0.22));
@@ -285,10 +287,9 @@ body.genius-active .hero-logo-mark {
 /* Responsive */
 @media (max-width: 767px) {
   section { padding-left: 1.25rem !important; padding-right: 1.25rem !important; }
-  .pill { font-size: 0.65rem; padding: 0.38rem 0.85rem; }
 }
 @media (max-width: 480px) {
-  .hero-logo-mark { width: 120px !important; height: 120px !important; margin-bottom: 1.5rem !important; }
+  .hero-logo-mark { width: 88px !important; height: 88px !important; margin-bottom: 1.1rem !important; }
 }
 
 /* Mobile chat layout (body.genius-chat, set by Genius while a conversation is
