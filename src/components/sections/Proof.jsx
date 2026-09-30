@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
-import NumberTicker from '../polish/NumberTicker';
+import MissedCallCalculator from './MissedCallCalculator';
+import { byId } from '../../data/packages';
+import { SWITCHBOARD_URL } from '../../data/site';
 
 /**
  * Proof — evidence that we actually build what Genius describes.
@@ -25,10 +27,12 @@ const PROOF_POINTS = [
   },
 ];
 
+// Static values on purpose: a count-up shows wrong numbers mid-animation.
+// The first two are Dee's figures and are not re-verified here.
 const STATS = [
-  { value: 7, label: 'systems live in production' },
-  { value: 5, label: 'industries served' },
-  { value: '1–2wk', label: 'discovery to first ship' },
+  { value: '7', label: 'systems live in production' },
+  { value: '5', label: 'industries served' },
+  { value: byId('blueprint').timeline.replace(' week', ' wk'), label: 'to a working prototype' },
 ];
 
 const DEMOS = [
@@ -98,11 +102,9 @@ export default function Proof() {
             ))}
           </ul>
           <div className="stats-row">
-            {STATS.map((s, i) => (
+            {STATS.map((s) => (
               <div key={s.label} className="stat-item">
-                <span className="stat-num grad-gold font-display">
-                  <NumberTicker value={s.value} />
-                </span>
+                <span className="stat-num grad-gold font-display">{s.value}</span>
                 <span className="stat-label">{s.label}</span>
               </div>
             ))}
@@ -174,7 +176,7 @@ export default function Proof() {
           href="https://platinum.simplegenius.io/demo"
           target="_blank"
           rel="noreferrer"
-          className="proof-frame"
+          className={`proof-frame${pingClass('platinum')}`}
           aria-label="Try the countertop quoting platform demo"
         >
           <div className="proof-frame-bar">
@@ -192,11 +194,13 @@ export default function Proof() {
               height="800"
               loading="lazy"
             />
-            <span className="proof-frame-kicker">Quoting platform — in production for a DFW countertop fabricator</span>
+            <span className="proof-frame-kicker">Quoting platform — built for a DFW countertop fabricator</span>
             <span className="proof-frame-cta">Try the demo quote builder {'↗︎'}</span>
           </div>
         </a>
       </div>
+
+      <MissedCallCalculator switchboardUrl={SWITCHBOARD_URL} />
     </section>
   );
 }
