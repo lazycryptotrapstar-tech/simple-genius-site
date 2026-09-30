@@ -34,5 +34,6 @@ export const FAQ = [
   {
     q: 'What does it cost?',
     a: `${priceLine}. Every build gets a fixed price before work starts, and the ${blueprint.name} fee is credited to your build if it starts within 30 days.`,
+    link: { href: '#packages', label: 'See the packages.' },
   },
 ];
