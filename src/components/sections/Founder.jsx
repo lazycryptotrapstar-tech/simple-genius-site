@@ -49,7 +49,7 @@ export default function Founder() {
           </p>
           <p className="founder-body">
             Everything on this page is his work: the private CRM and ticketing platform, the
-            event studio’s intake agent, the countertop quoting tool, the receptionist answering{' '}
+            creative studio’s AI assistant, the countertop quoting tool, the receptionist answering{' '}
             {DEMO_PHONE}, and Genius, the agent at the top of this page.
           </p>
           <div className="founder-actions">

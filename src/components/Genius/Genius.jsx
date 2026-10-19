@@ -319,7 +319,7 @@ export default function Genius() {
             <span>
               Already built in DFW:{' '}
               <a href="#proof">a countertop fabricator’s quoting tool</a>,{' '}
-              <a href="#proof">an event studio’s AI intake agent</a>, and an AI
+              <a href="#proof">a creative studio’s AI assistant</a>, and an AI
               receptionist you can call right now at{' '}
               <a href={DEMO_PHONE_TEL} className="genius-proofstrip-phone">{DEMO_PHONE}</a>.
             </span>
