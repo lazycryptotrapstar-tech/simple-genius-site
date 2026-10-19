@@ -48,8 +48,8 @@ export default function Founder() {
             and no handing your project to people you never meet.
           </p>
           <p className="founder-body">
-            Everything on this page is his work: the athletics platform demo, the event
-            studio’s intake agent, the countertop quoting tool, the receptionist answering{' '}
+            Everything on this page is his work: the private CRM and ticketing platform, the
+            event studio’s intake agent, the countertop quoting tool, the receptionist answering{' '}
             {DEMO_PHONE}, and Genius, the agent at the top of this page.
           </p>
           <div className="founder-actions">
