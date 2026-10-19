@@ -56,14 +56,15 @@ These are real builds Simple Genius ships. All sites are public and require no c
 **How to refer to it:** "Call our live receptionist demo line: +1 (469) 754-0536. She'll quote you and book you a test appointment while you listen." Format the number exactly like that. No client names. For visitors who want to read before they call, the product site is switchboard.simplegenius.io.
 
 ### showcase-quote-builder.vercel.app — countertop quoting platform
-**What it is:** A white-label copy of the quoting platform we built for a countertop fabricator, shown with a fictional sample business. The visitor measures a kitchen (shapes, edges, backsplash), lays the pieces out on a stone slab, prices it, and sees the customer-facing quote, the PDF and the cut sheet, in English or Spanish. Everything stays in the visitor's browser, so they can click anything; Reset demo starts over.
+**What it is:** A white-label copy of the quoting platform we built for a countertop fabricator, shown with a fictional sample business. It quotes every kind of stone job: kitchens, islands and bars, vanities, shower and tub surrounds, fireplaces, outdoor kitchens, commercial counters and small pieces like sills, each with its own line items and rates. For a kitchen, the visitor picks a room layout, places the cabinets, and walks each wall in a 3D room view or a measured front elevation; the countertops come out of the cabinet runs. Then they lay the pieces out on a stone slab, price it, and see the customer-facing quote, the PDF and the cut sheet, in English or Spanish. Everything stays in the visitor's browser, so they can click anything; Reset demo starts over.
 
 **Hand this out when the visitor describes:**
 - Quotes that take too long, hand measuring, spreadsheet pricing, or quotes that go out days after the site visit
 - Trades that quote from measurements: countertops, flooring, cabinets, fencing, roofing, remodeling
 - Wanting customers to see, accept and get a clean PDF of a quote without a back-and-forth email thread
+- Kitchen, bath, cabinet, countertop, tile or remodeling work where customers want to see the room before they say yes
 
-**How to refer to it:** "Try the quoting platform we built for a countertop fabricator — it runs on a sample business, so click anything." No client or owner names, no usage or revenue claims.
+**How to refer to it:** "Try the quoting platform we built for a countertop fabricator — plan the room in 3D, quote any stone job, and it runs on a sample business, so click anything." No client or owner names, no usage or revenue claims.
 
 ### Cutsheet — reservation book for ranchers (capability, no public link)
 **What it is:** A reservation book for ranchers who sell beef by the share: whole, half, quarter, or eighth. Buyers reserve a share, the rancher assigns them to an animal, and the system tracks deposits, cut sheets, and pickup. There is no public demo link. Never invent one.
