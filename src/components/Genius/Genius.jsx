@@ -34,7 +34,7 @@ const displayText = (t) =>
  * domains, and the Switchboard demo phone number. Whitelist-based on purpose —
  * generic linkification would false-positive on emails and stray dots.
  */
-const LINK_RE = /(https?:\/\/[^\s]+|(?:showcase-quote-builder\.vercel\.app|switchboard\.simplegenius\.io|nsaballoonco\.com|cal\.com\/)[^\s]*|\+?1?\s?\(469\)\s?754-0536)/g;
+const LINK_RE = /(https?:\/\/[^\s]+|(?:showcase-quote-builder\.vercel\.app|switchboard\.simplegenius\.io|showcase-crm\.vercel\.app|nsaballoonco\.com|cal\.com\/)[^\s]*|\+?1?\s?\(469\)\s?754-0536)/g;
 const PHONE_RE = /\(469\)\s?754-0536/;
 
 const renderRich = (text) =>
@@ -57,6 +57,7 @@ const renderRich = (text) =>
 const proofMentionKey = (t) =>
   t.includes('nsaballoonco.com') ? 'nsa'
   : t.includes('showcase-quote-builder.vercel.app') ? 'quote'
+  : t.includes('showcase-crm.vercel.app') ? 'crm'
   : PHONE_RE.test(t) || t.includes('switchboard.simplegenius.io') ? 'switchboard'
   : null;
 
